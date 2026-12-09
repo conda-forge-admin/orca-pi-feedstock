@@ -32,6 +32,7 @@ test:
     - opi
   commands:
     - pip check
+    - python -c "import opi; assert opi.__version__ == '{{ version }}', opi.__version__"
   requires:
     - pip
     - python {{ python_min }}
