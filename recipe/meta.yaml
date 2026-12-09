@@ -25,7 +25,7 @@ requirements:
     - numpy >=2.2.6,<3
     - platformdirs >=4.3.8,<5
     - pydantic >=2.11.5,<3
-    - rdkit >=2025.3.2,<2026
+    - rdkit >=2025.3.2,<2027
     - semantic_version >=2.10.0,<3
 
 test:
@@ -40,7 +40,7 @@ test:
 about:
   home: https://www.faccts.de/docs#opi
   dev_url: https://github.com/faccts/opi
-  doc_url: https://www.faccts.de/docs/opi/2.0/docs
+  doc_url: https://www.faccts.de/docs/opi/3.0/docs
   summary: Python interface for the quantum chemical ORCA software package
   license: GPL-3.0-only
   license_file: LICENSE
