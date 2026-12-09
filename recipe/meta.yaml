@@ -1,4 +1,4 @@
-{% set version = "2.0.0" %}
+{% set version = "3.0.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/orca-pi/orca_pi-{{ version }}.tar.gz
-  sha256: 16b4216157ede83cd7867cf4f2d3307653b033f4c7e59a2826e8a03686dac4d1
+  sha256: 87b11565813086e588b8498e3f107c49c3b9d4ea9c0d717ce601daf3e3d8768a
 
 build:
   noarch: python
